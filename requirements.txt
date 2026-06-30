@@ -1,0 +1,4 @@
+phonenumbers
+python-dateutil
+pymupdf
+pandas
